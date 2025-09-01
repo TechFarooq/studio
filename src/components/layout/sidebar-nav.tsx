@@ -67,8 +67,10 @@ export default function SidebarNav() {
                   asChild
                   tooltip={{ children: item.label, side: 'right' }}
                 >
+                  <>
                     <item.icon />
                     <span>{item.label}</span>
+                  </>
                 </SidebarMenuButton>
               </Link>
             </SidebarMenuItem>
@@ -87,8 +89,10 @@ export default function SidebarNav() {
                             asChild
                             tooltip={{ children: item.label, side: 'right' }}
                             >
+                              <>
                                 <item.icon />
                                 <span>{item.label}</span>
+                              </>
                             </SidebarMenuButton>
                         </Link>
                         </SidebarMenuItem>
